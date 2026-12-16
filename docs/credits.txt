@@ -1,0 +1,3 @@
+Two screens, one wandering window. Screenward puts new windows where you’re working and lets native Alt+Tab follow your cursor on compatible Windows 11 builds.
+
+Music: Happy Beats / Business Moves Vol. 12 by Sascha Ende, https://ende.app (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/). Trimmed, mixed and faded. Sound effects by Kenney (CC0).

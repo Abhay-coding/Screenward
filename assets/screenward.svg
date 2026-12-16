@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="title">
+  <title id="title">Screenward</title>
+  <rect x="1" y="1" width="30" height="30" rx="7" fill="#17243A"/>
+  <path d="M6 12h4v10h10v4H6Z" fill="#B6CCEC"/>
+  <path d="M12 6h14v14H12Zm4 4v6h6v-6Z" fill="#5CF3C5" fill-rule="evenodd"/>
+</svg>
